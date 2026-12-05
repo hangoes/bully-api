@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+            
+*{
+    font-family: "Merriweather", serif;
+}
+
+body {
+            margin: 0;
+            background: #f1ebdd;
+        }
+
+        header {
+            background: #182b46;
+            border-bottom: 4px solid #c4a35a;
+            padding: 25px 40px;
+            color: #c4a35a;
+            font-family: Georgia, serif;
+            display: flex;
+            place-items: center;
+            gap:1rem;
+        }
+
+        .text{
+            place-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            letter-spacing: 10px;
+        }
+
+        header p {
+            margin-bottom: 0;
+            color: #f1ebdd;
+        }
+
+        header img{
+            height: 85px;
+        }
+
+        .swagger-ui .info .title {
+            font-family: Georgia, serif;
+            color: #182b46;
+        }
+
+        .swagger-ui .opblock.opblock-get {
+            background: #e5e9ed;
+            border-color: #182b46;
+        }
+
+        .swagger-ui .opblock.opblock-get
+        .opblock-summary-method {
+            background: #182b46;
+        }
+
+        .swagger-ui .btn.execute {
+            background: #182b46;
+            border-color: #182b46;
+        }
+
+        .swagger-ui .opblock-tag {
+            color: #182b46;
+            font-family: Georgia, serif;
+        }
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    margin: 1.2rem 0;
+}
+
+.social-links a {
+    display: flex;
+    color: grey;
+    opacity: 0.65;
+    transition: opacity 0.2s ease;
+}
+
+.social-links svg {
+    width: 26px;
+    height: 26px;
+}
+
+.social-links a:hover {
+    opacity: 1;
+}
