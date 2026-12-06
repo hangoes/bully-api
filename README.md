@@ -1,3 +1,4 @@
+<div align="center">
 ![Bully Game](./docs/assets/logo.png) 
 # Bully Scholaship Edition API
 
@@ -167,3 +168,4 @@ Local endpoints:
 This is an independent, unofficial fan project for educational purposes. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Bully and its related characters, artwork, logos and trademarks belong to their respective rights holders.
 
 Made with love for the Bully community.
+</div>
