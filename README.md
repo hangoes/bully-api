@@ -1,4 +1,4 @@
-<div align="center">
+<div align="justify">
 ![Bully Game](./docs/assets/logo.png) 
 # Bully Scholaship Edition API
 
