@@ -1,6 +1,7 @@
-<div align="justify">
-![Bully Game](./docs/assets/logo.png) 
-# Bully Scholaship Edition API
+<p align="center">
+    <img src="./docs/assets/logo.png" alt="Bully">
+    <h1 align="center"> Bully Scholaship Edition API </h1>
+</p>
 
 ![Java 21](https://img.shields.io/badge/Java-21-E76F00?style=flat-square)
 ![Spring Boot 4](https://img.shields.io/badge/Spring%20Boot-4-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -168,4 +169,3 @@ Local endpoints:
 This is an independent, unofficial fan project for educational purposes. It is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Bully and its related characters, artwork, logos and trademarks belong to their respective rights holders.
 
 Made with love for the Bully community.
-</div>
