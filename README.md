@@ -1,4 +1,5 @@
-# Bully API
+![Bully Game](./docs/assets/logo.png) 
+# Bully Scholaship Edition API
 
 ![Java 21](https://img.shields.io/badge/Java-21-E76F00?style=flat-square)
 ![Spring Boot 4](https://img.shields.io/badge/Spring%20Boot-4-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -8,11 +9,8 @@
 
 An unofficial, read-only REST API inspired by Rockstar Games' **Bully: Scholarship Edition**. Explore the characters and cliques of Bullworth Academy through a searchable character database.
 
+![Live API](./docs/assets/cap.png)
 **[Live API](https://bully-api-mc0q.onrender.com/api/characters) · [Interactive documentation](https://bully-api-mc0q.onrender.com/docs/fonts/index.html#/)**
-
-<!-- Add a screenshot of your customized Swagger UI here once you have uploaded it to the repository.
-![Bully API documentation](docs/assets/swagger-preview.png)
--->
 
 > The API is hosted on a free Render instance. The first request after a period of inactivity may take longer while the service starts.
 
@@ -106,14 +104,17 @@ flowchart TD
 
 The Docker image includes the application, migrations, character portraits and custom documentation. Database credentials are supplied at runtime through environment variables, not embedded in the source code or container image.
 
-## Running locally
+<details>
+<summary>Running locally</summary>
 
 ### Prerequisites
 
-- Docker Engine (Linux instructions below).
+- Docker Engine.
 - A running PostgreSQL server and an empty database owned by your application database user, or an existing database already managed by the project's Flyway migrations.
 
-Clone this repository using its GitHub **Code** button, then open a terminal in the project root.
+```
+git clone https://github.com/hangoes/bully-api/tree/main
+```
 
 Create a local `.env` file alongside the `Dockerfile`:
 
@@ -147,6 +148,8 @@ Local endpoints:
 
 - API: `http://localhost:8080/api/characters`
 - Documentation: `http://localhost:8080/docs/fonts/index.html`
+
+</details>
 
 ## Roadmap
 
