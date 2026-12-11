@@ -1,13 +1,17 @@
 <p align="center">
     <img src="./docs/assets/logo.png" alt="Bully">
     <h1 align="center"> Bully Scholarship Edition API </h1>
+    So here I am, at probably the worst school in the country, whose alumni are nothing but arms dealers, serial killers, and corporate lawyers.
 </p>
 
-![Java 21](https://img.shields.io/badge/Java-21-E76F00?style=flat-square)
-![Spring Boot 4](https://img.shields.io/badge/Spring%20Boot-4-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white)
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-E76F00?style=flat-square">
+  <img src="https://img.shields.io/badge/Spring%20Boot-4-6DB33F?style=flat-square&logo=springboot&logoColor=white">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white">
+</p>
 
 An unofficial, read-only REST API inspired by Rockstar Games' **Bully: Scholarship Edition**. Explore the characters and cliques of Bullworth Academy through a searchable character database.
 
