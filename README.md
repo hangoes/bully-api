@@ -1,7 +1,7 @@
 <p align="center">
     <img src="./docs/assets/logo.png" alt="Bully">
     <h1 align="center"> Bully Scholarship Edition API </h1>
-    <p align="center" style="font-style: italic;">So here I am, at probably the worst school in the country, whose alumni are nothing but arms dealers, serial killers, and corporate lawyers. — Jimmy Hopkins</p>
+    <p align="center"> *So here I am, at probably the worst school in the country, whose alumni are nothing but arms dealers, serial killers, and corporate lawyers. — Jimmy Hopkins* </p>
 </p>
 
 
@@ -12,8 +12,10 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
   <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white">
 </p>
+![Live API](./docs/assets/cap.png)
+**[Live API](https://bully-api-mc0q.onrender.com/api/characters) · [Interactive documentation](https://bully-api-mc0q.onrender.com/docs/fonts/index.html#/)**
 
-An unofficial, read-only REST API inspired by Rockstar Games' **Bully: Scholarship Edition**. Explore the characters and cliques of Bullworth Academy through a searchable character database.
+<p align="center"> An unofficial, read-only REST API inspired by Rockstar Games' **Bully: Scholarship Edition**. Explore the characters and cliques of Bullworth Academy through a searchable character database.</p>
 
 ![Live API](./docs/assets/cap.png)
 **[Live API](https://bully-api-mc0q.onrender.com/api/characters) · [Interactive documentation](https://bully-api-mc0q.onrender.com/docs/fonts/index.html#/)**
