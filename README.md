@@ -1,7 +1,7 @@
 <p align="center">
     <img src="./docs/assets/logo.png" alt="Bully">
     <h1 align="center"> Bully Scholarship Edition API </h1>
-    So here I am, at probably the worst school in the country, whose alumni are nothing but arms dealers, serial killers, and corporate lawyers.
+    <p align="center" style="font-style:italic;">So here I am, at probably the worst school in the country, whose alumni are nothing but arms dealers, serial killers, and corporate lawyers. — Jimmy Hopkins</p>
 </p>
 
 
