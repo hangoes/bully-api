@@ -1,6 +1,6 @@
 <p align="center">
     <img src="./docs/assets/logo.png" alt="Bully">
-    <h1 align="center"> Bully Scholaship Edition API </h1>
+    <h1 align="center"> Bully Scholarship Edition API </h1>
 </p>
 
 ![Java 21](https://img.shields.io/badge/Java-21-E76F00?style=flat-square)
